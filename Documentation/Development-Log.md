@@ -1,34 +1,40 @@
-\# Development Log
+\## Day 2 - December 2, 2026
 
 
 
-\## Day 1 - December 1, 2026
+\### Topics Learned
+
+\- What programming is
+
+\- What C++ is
+
+\- Variables
+
+\- Data types
+
+\- Input and output
+
+\- Mathematical operators
+
+\- Basic C++ program structure
 
 
 
-\### Completed
+\### Practical Work
 
-\- Learned basic Git concepts.
+\- Created first C++ console application
 
-\- Installed Git.
+\- Displayed text using cout
 
-\- Created GitHub account.
+\- Received input using cin
 
-\- Created project repository.
+\- Created and modified variables
 
-\- Created project directory structure.
-
-\- Created initial game documentation.
-
-
-
-\### Problems
-
-\- None recorded yet.
+\- Built Detective Status program
 
 
 
 \### Next Goal
 
-Learn C++ fundamentals.
+Learn conditional statements and logical operators.
 

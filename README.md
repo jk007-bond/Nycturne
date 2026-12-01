@@ -5,7 +5,7 @@ A short psychological detective mystery.
 The player takes the role of a detective investigating a serial killer from his own room. The detective experiences worsening night vision after 6 PM. As the investigation progresses, changing surroundings and evidence that contradicts the investigation.
 
 ## Genre
-Psychological Thriller/Detective Mystery
+Psychological Thriller / Detective Mystery
 
 ## Estimated Playtime
 15–30 minutes

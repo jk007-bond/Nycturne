@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\Day03_InvestigationSystem.obj",
+            "outputs": [
+                "x64\\Debug\\Day03_InvestigationSystem.cpp.obj.dt.module.json",
+                "x64\\Debug\\Day03_InvestigationSystem.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

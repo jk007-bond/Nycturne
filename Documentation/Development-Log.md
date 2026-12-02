@@ -1,40 +1,40 @@
-\## Day 2 - December 2, 2026
+\## Day 3 - December 3, 2026
 
 
 
 \### Topics Learned
 
-\- What programming is
+\- Conditional statements
 
-\- What C++ is
+\- if and else
 
-\- Variables
+\- else if
 
-\- Data types
+\- Comparison operators
 
-\- Input and output
+\- Logical operators
 
-\- Mathematical operators
-
-\- Basic C++ program structure
+\- Nested conditions
 
 
 
 \### Practical Work
 
-\- Created first C++ console application
+\- Created conditional programs
 
-\- Displayed text using cout
+\- Built investigation decision system
 
-\- Received input using cin
+\- Built alertness classification system
 
-\- Created and modified variables
 
-\- Built Detective Status program
+
+\### Problems
+
+\- Record any errors encountered.
 
 
 
 \### Next Goal
 
-Learn conditional statements and logical operators.
+Learn loops in C++.
 
